@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Online Store</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1 class="logo">My Store</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><button id="cart-btn">Cart (<span id="cart-count">0</span>)</button></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="container">
+                <h2>Welcome to My Online Store</h2>
+                <p>Discover amazing products at great prices!</p>
+            </div>
+        </section>
+
+        <section id="products" class="products">
+            <div class="container">
+                <h2>Our Products</h2>
+                <div class="product-grid">
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=300&h=200&fit=crop" alt="Wireless Headphones">
+                        <h3>Wireless Headphones</h3>
+                        <p>High-quality sound with noise cancellation. Perfect for music lovers.</p>
+                        <p class="price">$99.99</p>
+                        <a href="https://example.com/buy/headphones" class="buy-btn">Buy Now</a>
+                        <button class="add-to-cart" data-name="Wireless Headphones" data-price="99.99">Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=300&h=200&fit=crop" alt="Smartphone">
+                        <h3>Smartphone</h3>
+                        <p>Latest model with advanced camera and fast processor.</p>
+                        <p class="price">$699.99</p>
+                        <a href="https://example.com/buy/smartphone" class="buy-btn">Buy Now</a>
+                        <button class="add-to-cart" data-name="Smartphone" data-price="699.99">Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=300&h=200&fit=crop" alt="Book: The Great Gatsby">
+                        <h3>The Great Gatsby</h3>
+                        <p>A classic novel by F. Scott Fitzgerald. Timeless story of love and ambition.</p>
+                        <p class="price">$12.99</p>
+                        <a href="https://example.com/buy/gatsby" class="buy-btn">Buy Now</a>
+                        <button class="add-to-cart" data-name="The Great Gatsby" data-price="12.99">Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=300&h=200&fit=crop" alt="Running Shoes">
+                        <h3>Running Shoes</h3>
+                        <p>Comfortable and durable shoes for your daily runs.</p>
+                        <p class="price">$79.99</p>
+                        <a href="https://example.com/buy/shoes" class="buy-btn">Buy Now</a>
+                        <button class="add-to-cart" data-name="Running Shoes" data-price="79.99">Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=300&h=200&fit=crop" alt="Watch">
+                        <h3>Analog Watch</h3>
+                        <p>Elegant timepiece with leather strap. Perfect for any occasion.</p>
+                        <p class="price">$149.99</p>
+                        <a href="https://example.com/buy/watch" class="buy-btn">Buy Now</a>
+                        <button class="add-to-cart" data-name="Analog Watch" data-price="149.99">Add to Cart</button>
+                    </div>
+                    <div class="product-card">
+                        <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=300&h=200&fit=crop" alt="Laptop">
+                        <h3>Gaming Laptop</h3>
+                        <p>Powerful laptop for gaming and work. High-end specs.</p>
+                        <p class="price">$1299.99</p>
+                        <a href="https://example.com/buy/laptop" class="buy-btn">Buy Now</a>
+                        <button class="add-to-cart" data-name="Gaming Laptop" data-price="1299.99">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2023 My Store. All rights reserved.</p>
+            <p>Contact: info@mystore.com</p>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div id="cart-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Your Cart</h2>
+            <div id="cart-items"></div>
+            <p>Total: $<span id="cart-total">0.00</span></p>
+            <button id="checkout-btn">Checkout</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
